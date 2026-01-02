@@ -262,6 +262,59 @@ export default function ContactPage() {
           </div>
         </div>
       </section>
+
+      {/* Map Section */}
+      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white/50 backdrop-blur-sm">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-12">
+            <h2 className="text-4xl md:text-5xl font-bold mb-4 gradient-text-premium text-premium">
+              Find Us
+            </h2>
+            <p className="text-xl text-gray-600">
+              Visit us at our office in the heart of Covent Garden, London
+            </p>
+          </div>
+          
+          <div className="glass-effect-premium rounded-3xl overflow-hidden premium-shadow-lg">
+            <div className="relative w-full" style={{ paddingBottom: '56.25%' }}>
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m13!1m8!1m3!1d19872.722568435693!2d-0.121213!3d51.49321!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zNTHCsDI5JzM1LjAiTiAwwrAwNycxNy41Ilc!5e0!3m2!1sen!2sus!4v1767337863571!5m2!1sen!2sus"
+                width="100%"
+                height="100%"
+                style={{ 
+                  position: 'absolute',
+                  top: 0,
+                  left: 0,
+                  border: 0,
+                  borderRadius: '1.5rem'
+                }}
+                allowFullScreen
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                className="w-full h-full"
+              />
+            </div>
+            <div className="p-6 bg-gradient-to-br from-orange-50 to-red-50 border-t border-orange-200">
+              <div className="flex items-center justify-center space-x-2 text-gray-700">
+                <span className="text-2xl">📍</span>
+                <p className="font-semibold text-lg">
+                  71-75 Shelton Street, Covent Garden, London, WC2H 9JQ
+                </p>
+              </div>
+              <div className="text-center mt-4">
+                <a
+                  href="https://www.google.com/maps/dir/?api=1&destination=71-75+Shelton+Street,+Covent+Garden,+London,+WC2H+9JQ"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-block px-6 py-3 bg-gradient-to-r from-orange-500 to-red-500 text-white rounded-full font-semibold hover:shadow-lg hover:scale-105 transition-all duration-300 mt-4"
+                >
+                  Get Directions
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
   );
 }
